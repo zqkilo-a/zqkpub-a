@@ -1,3 +1,7 @@
+commands_restrictions:
+  refresh:
+    conditions:
+      - sender-permission >= admin
 queue_rules:
   - name: default
     queue_conditions:
