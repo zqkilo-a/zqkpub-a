@@ -2,7 +2,7 @@ commands_restrictions:
   queue:
     conditions:
       - or:
-          - base != main
+          - author = manoelprovider20-lgtm
           - sender-permission >= admin
 queue_rules:
   - name: default
