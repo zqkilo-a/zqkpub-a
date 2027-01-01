@@ -1,16 +1,4 @@
-commands_restrictions:
-  refresh:
-    conditions:
-      - sender-permission >= admin
 queue_rules:
   - name: default
     queue_conditions:
-      - base = main
-pull_request_rules:
-  - name: zq fala como outro
-    conditions:
-      - base = main
-    actions:
-      comment:
-        message: zq-h1 comentario
-        bot_account: manoelprovider20-lgtm
+      - title ~= pronto
