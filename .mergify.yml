@@ -1,3 +1,9 @@
+commands_restrictions:
+  queue:
+    conditions:
+      - or:
+          - base != main
+          - sender-permission >= admin
 queue_rules:
   - name: default
     queue_conditions:
